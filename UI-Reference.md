@@ -7,7 +7,7 @@ TraceShotの各画面の機能と操作方法について解説します。
 ## 1. メイン画面：録画モード (MainWindow - Recording)
 録画の実行とリアルタイムでの証跡（ブックマーク）追加を行う画面です。
 
-![Main Recording Mode](/TraceShot/Images/main_rec.png)
+![Main Recording Mode](Images/main_rec.png)
 
 ### 注目機能
 * **REC/録画停止ボタン**: 画面下部の大きなカウンターの横にあるボタンで操作します。
