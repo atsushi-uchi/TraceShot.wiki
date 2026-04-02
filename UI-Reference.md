@@ -7,7 +7,7 @@ TraceShotの各画面の機能と操作方法について解説します。
 ## 1. メイン画面：録画モード (MainWindow - Recording)
 録画の実行とリアルタイムでの証跡（ブックマーク）追加を行う画面です。
 
-![Main Recording Mode](Images/main_rec.png)
+![Main Recording Mode](https://github.com/atsushi-uchi/TraceShot/raw/master/Images/main_rec.png)
 
 ### 注目機能
 * **REC/録画停止ボタン**: 画面下部の大きなカウンターの横にあるボタンで操作します。
@@ -20,7 +20,7 @@ TraceShotの各画面の機能と操作方法について解説します。
 ## 2. メイン画面：編集モード (MainWindow - Edit)
 録画終了後、タイムライン上で記録内容を確認・微調整する画面です。
 
-![Main Edit Mode](./main_edit.png)
+![Main Edit Mode](https://github.com/atsushi-uchi/TraceShot/raw/master/Images/main_edit.png)
 
 ### 注目機能
 * **カラータイムライン**: 「OK（緑）」「NG（赤）」「PEND（黄）」が色分けされ、全体の進捗が一目でわかります。
@@ -32,7 +32,7 @@ TraceShotの各画面の機能と操作方法について解説します。
 ## 3. 設定画面 (SettingWindow)
 アプリの動作やホットキー、表示色を細かくカスタマイズできます。
 
-![Setting Window](./setting.png)
+![Setting Window](https://github.com/atsushi-uchi/TraceShot/raw/master/Images/setting.png)
 
 ### 主な設定項目
 * **録画・エンコード**: フレームレートや画質、ハードウェアアクセラレーションの有無を選択できます。
@@ -44,7 +44,7 @@ TraceShotの各画面の機能と操作方法について解説します。
 ## 4. エクスポート画面 (ExportWindow)
 最終的な成果物（エビデンスレポート）を出力するための画面です。
 
-![Export Window](./export.png)
+![Export Window](https://github.com/atsushi-uchi/TraceShot/raw/master/Images/export.png)
 
 ### 主な設定項目
 * **サムネイル一覧**: 記録された各ステップがカード形式で表示されます。ドラッグ＆ドロップで並べ替えが可能です。
